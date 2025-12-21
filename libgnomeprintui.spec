@@ -19,6 +19,11 @@ Source0:	ftp://ftp.gnome.org/pub/GNOME/sources/libgnomeprintui/%{url_ver}/%{name
 # (fc) 2.18.3-2mdv use system-config-printer, not gnome-cups-add
 Patch0:		libgnomeprintui-2.18.3-system-config-printer.patch
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	gnome-icon-theme
 BuildRequires:	gnome-icon-theme-devel
 BuildRequires:	gtk-doc
